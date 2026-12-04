@@ -1,6 +1,6 @@
 cask "dbrover" do
-  version "0.43.0"
-  sha256 "7f8f6097be131a4b7519d3db008716c8d194e29b0dc226a7c653808356d8740b"
+  version "0.44.0"
+  sha256 "5ad24eb8c3c4a5cfe3cb9127f64d1a7b0c9f26703ae0994e994a4b86ff77cb1f"
 
   url "https://github.com/navasvarela/dbrover/releases/download/v#{version}/dbrover-#{version}-macos-universal.dmg"
   name "DbRover"
